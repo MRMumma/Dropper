@@ -401,6 +401,7 @@ GameObject:
   - component: {fileID: 1111141871}
   - component: {fileID: 1111141870}
   - component: {fileID: 1111141873}
+  - component: {fileID: 1111141874}
   m_Layer: 0
   m_Name: EventSystem
   m_TagString: Untagged
@@ -481,6 +482,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 54b7006b1d0a51a40bea31874c6b93ec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SceneChanger
+--- !u!114 &1111141874
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1111141869}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4c20dc85db7554479b8288062143642, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameStart
 --- !u!1 &1336346047
 GameObject:
   m_ObjectHideFlags: 0

@@ -7,4 +7,6 @@ public class GlobalVariables : MonoBehaviour
     public static int finalScore = 0;
 
     public static int controls;
+
+    public static bool firstLoad = true;
 }

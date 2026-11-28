@@ -1,4 +1,3 @@
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -7,8 +6,10 @@ public class DropdownChanger : MonoBehaviour
     public Dropdown controlsDropdown;
     void Start()
     {
+        //sets the value of the dropdown at the start to the global dropdown value for character controls
         controlsDropdown.value = GlobalVariables.controls;
 
+        //adds a listener for when the dropdown has been changed
         controlsDropdown.onValueChanged.AddListener(delegate {
             OnDropdownChanged(controlsDropdown);
         });
@@ -16,6 +17,7 @@ public class DropdownChanger : MonoBehaviour
 
     void OnDropdownChanged(Dropdown dropDown)
     {
+        //used to make sure the value of the dropdown is changing when new values are selected
         Debug.Log("Dropdown Value: " + dropDown.value);
     }
 
@@ -46,7 +48,10 @@ public class DropdownChanger : MonoBehaviour
 
     void Update()
     {
+        //runs ChangeControlValue to get the current value of the dropdown
         ChangeControlsValue();
+
+        //sets the global variable to the current value of the dropdown
         GlobalVariables.controls = controlsDropdown.value;
     }
 }

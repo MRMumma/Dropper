@@ -136,6 +136,7 @@ public class PlayerMovement : MonoBehaviour
         if (GlobalVariables.controls == 0)
         {
             Vector2 Velocity = rb.linearVelocity;
+            Debug.Log("controls is " + GlobalVariables.controls);
 
             if (Input.touchCount > 0)
             {
