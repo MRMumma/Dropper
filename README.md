@@ -44,8 +44,18 @@ The project demonstrates programming concepts such as conditional logic, methods
 1. Clone or download this repository.
 2. Open the project using Unity Hub.
 3. Install the Unity Editor version specified in `ProjectSettings/ProjectVersion.txt`, if necessary.
-4. Open the game's main scene.
+4. Open the GameMenu scene.
 5. Press Play to start the game.
+
+## Download and Play
+
+Download Dropper for Windows: https://github.com/MRMumma/Dropper/releases/tag/v1.0.1
+
+1. Download the ZIP file.
+2. Extract all files.
+3. Run Dropper.exe.
+
+No Unity installation is required.
 
 ## Future Improvements
 
